@@ -9,8 +9,11 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python: ['3.9', '3.12', '3.14']
+        python: ['3.12', '3.14']
         include:
+          # The Python 3.9 tool cache ends at Ubuntu 24.04.
+          - os: ubuntu-24.04
+            python: '3.9'
           - os: windows-latest
             python: '3.12'
     runs-on: ${{ matrix.os }}
