@@ -1,0 +1,6 @@
+interface:
+  display_name: "Figma Desktop & Remote"
+  short_description: "Inspect Figma layers, assets and visual differences"
+  default_prompt: "Use $figma-desktop to inspect this Figma link, trace layers and verify assets. Use Desktop unless I choose remote."
+policy:
+  allow_implicit_invocation: true

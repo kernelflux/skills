@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+captures/
+*.log
+.env*
+node_modules/
+.agents/
+.claude/
+.gemini/
+.figma-android/
+*.pem
+*.key
