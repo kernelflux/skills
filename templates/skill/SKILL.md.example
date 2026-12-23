@@ -1,0 +1,14 @@
+---
+name: example-skill
+description: Describe the task, when to use this skill and what falls outside its scope.
+---
+
+# Example skill
+
+State the outcome and required inputs. Use the user's language.
+
+## Steps
+
+1. Check the inputs and required tools. Explain how to recover if a prerequisite is missing.
+2. Run the smallest action needed. Resolve included files relative to this directory.
+3. Verify the result. Report evidence, output locations and any remaining gaps.
